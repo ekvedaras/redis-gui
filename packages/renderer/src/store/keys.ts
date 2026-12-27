@@ -20,7 +20,7 @@ interface State {
   cursor: number,
   selected: string | undefined,
   pattern: string,
-  ttlTimer: NodeJS.Timer | undefined,
+  ttlTimer: ReturnType<typeof setInterval> | undefined,
   checkboxesVisible: boolean,
   selectedKeys: string[],
 }
